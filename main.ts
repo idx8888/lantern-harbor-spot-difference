@@ -1,3 +1,9 @@
+// Lantern Harbor — Spot the Difference, entered for make.fun's spot-the-difference bounty.
+// Three hand-drawn dusk scenes (harbor, night market, lighthouse cove), seven designed
+// differences each, two panels side by side, hints, combo scoring and a countdown timer.
+// This entrypoint hands the static game in: it copies game/ and screenshots/ to the output
+// directory and writes dossier.json for the judge, exactly as the kit's starter does below.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
